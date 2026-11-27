@@ -1,3 +1,6 @@
+# Copyright (c) 2022 Shintaro Shiba
+# SPDX-License-Identifier: GPL-3.0-or-later
+# https://github.com/tub-rip/event_based_optical_flow
 from .event_utils import crop_event, generate_events, set_event_origin_to_zero, undistort_events
 from .flow_utils import (
     calculate_flow_error_numpy,
